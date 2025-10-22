@@ -1,0 +1,10 @@
+node_modules
+dist
+.git
+.gitignore
+README.md
+LUPUS_IN_FABULA_REGOLE.md
+PIANO_SVILUPPO_APP.md
+*.log
+.DS_Store
+

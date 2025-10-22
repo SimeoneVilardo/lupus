@@ -1,0 +1,30 @@
+# Cloudflare Pages Configuration
+name = "lupus-in-fabula"
+compatibility_date = "2024-01-01"
+
+[build]
+command = "npm run build"
+cwd = "."
+watch_dir = "src"
+
+[build.upload]
+format = "service-worker"
+dir = "dist"
+main = "./dist"
+
+[[build.upload.rules]]
+type = "ESModule"
+globs = ["**/*.js"]
+
+[[build.upload.rules]]
+type = "CompiledWasm"
+globs = ["**/*.wasm"]
+
+[[build.upload.rules]]
+type = "Text"
+globs = ["**/*.txt", "**/*.html", "**/*.xml"]
+
+[[build.upload.rules]]
+type = "Data"
+globs = ["**/*.jpg", "**/*.png", "**/*.gif", "**/*.svg", "**/*.ico", "**/*.webp"]
+
